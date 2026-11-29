@@ -9685,7 +9685,7 @@
         "time": "19:00",
         "nature": "GP 22 / 23",
         "isLive": false,
-        "isFinished": false,
+        "isFinished": true,
         "score": "",
         "showHomeTeam1": false,
         "channels": [
@@ -9709,8 +9709,8 @@
         "time": "23:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "91 - 116",
         "channels": [
             "beinsports",
             "dazn"
@@ -9733,8 +9733,8 @@
         "time": "00:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "116 - 118",
         "channels": [
             "beinsports",
             "dazn"
@@ -9757,8 +9757,8 @@
         "time": "02:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "108 - 107",
         "channels": [
             "beinsports",
             "dazn"
@@ -9781,8 +9781,8 @@
         "time": "02:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "119 - 111",
         "channels": [
             "beinsports",
             "dazn"
@@ -9805,8 +9805,8 @@
         "time": "02:30",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "131 - 93",
         "channels": [
             "beinsports",
             "dazn"
