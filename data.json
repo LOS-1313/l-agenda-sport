@@ -5553,9 +5553,9 @@
         "venue": "Little Caesars Arena (Detroit - États-Unis)",
         "time": "01:00",
         "nature": "Saison Régulière",
-        "isLive": true,
-        "isFinished": false,
-        "score": "9 - 12",
+        "isLive": false,
+        "isFinished": true,
+        "score": "97 - 89",
         "channels": [
             "beinsports",
             "dazn"
@@ -5577,9 +5577,9 @@
         "venue": "Xfinity Mobile Arena (Philadelphia - États-Unis)",
         "time": "01:00",
         "nature": "Saison Régulière",
-        "isLive": true,
-        "isFinished": false,
-        "score": "4 - 9",
+        "isLive": false,
+        "isFinished": true,
+        "score": "119 - 103",
         "channels": [
             "beinsports",
             "dazn"
@@ -5602,8 +5602,8 @@
         "time": "01:30",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "105 - 99",
         "channels": [
             "beinsports",
             "dazn"
@@ -5626,8 +5626,8 @@
         "time": "02:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "96 - 104",
         "channels": [
             "beinsports",
             "dazn"
@@ -5650,8 +5650,8 @@
         "time": "02:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "114 - 103",
         "channels": [
             "beinsports",
             "dazn"
@@ -5674,8 +5674,8 @@
         "time": "02:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "123 - 129",
         "channels": [
             "beinsports",
             "dazn"
@@ -5698,8 +5698,8 @@
         "time": "02:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "111 - 119",
         "channels": [
             "beinsports",
             "dazn"
@@ -5722,8 +5722,8 @@
         "time": "02:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "119 - 127",
         "channels": [
             "beinsports",
             "dazn"
@@ -5746,8 +5746,8 @@
         "time": "02:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "120 - 109",
         "channels": [
             "beinsports",
             "dazn"
@@ -5770,8 +5770,8 @@
         "time": "03:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "116 - 101",
         "channels": [
             "beinsports",
             "dazn"
@@ -5794,8 +5794,8 @@
         "time": "04:30",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "122 - 124",
         "channels": [
             "beinsports",
             "dazn"
@@ -5817,9 +5817,9 @@
         "venue": "Kaseya Center (Miami - États-Unis)",
         "time": "01:30",
         "nature": "Saison Régulière",
-        "isLive": false,
+        "isLive": true,
         "isFinished": false,
-        "score": "",
+        "score": "121 - 112",
         "channels": [
             "beinsports",
             "dazn"
@@ -5841,9 +5841,9 @@
         "venue": "United Center (Chicago - États-Unis)",
         "time": "02:00",
         "nature": "Saison Régulière",
-        "isLive": false,
+        "isLive": true,
         "isFinished": false,
-        "score": "",
+        "score": "84 - 92",
         "channels": [
             "beinsports",
             "dazn"
@@ -5865,9 +5865,9 @@
         "venue": "SoFi Stadium (Inglewood - USA)",
         "time": "02:15",
         "nature": "Semaine 13 / 18",
-        "isLive": false,
+        "isLive": true,
         "isFinished": false,
-        "score": "",
+        "score": "7 - 9",
         "channels": [
             "beinsports",
             "dazn"
