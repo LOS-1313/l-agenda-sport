@@ -5817,9 +5817,9 @@
         "venue": "Kaseya Center (Miami - États-Unis)",
         "time": "01:30",
         "nature": "Saison Régulière",
-        "isLive": true,
-        "isFinished": false,
-        "score": "121 - 112",
+        "isLive": false,
+        "isFinished": true,
+        "score": "125 - 121",
         "channels": [
             "beinsports",
             "dazn"
@@ -5841,9 +5841,9 @@
         "venue": "United Center (Chicago - États-Unis)",
         "time": "02:00",
         "nature": "Saison Régulière",
-        "isLive": true,
-        "isFinished": false,
-        "score": "84 - 92",
+        "isLive": false,
+        "isFinished": true,
+        "score": "104 - 116",
         "channels": [
             "beinsports",
             "dazn"
@@ -5865,9 +5865,9 @@
         "venue": "SoFi Stadium (Inglewood - USA)",
         "time": "02:15",
         "nature": "Semaine 13 / 18",
-        "isLive": true,
-        "isFinished": false,
-        "score": "7 - 9",
+        "isLive": false,
+        "isFinished": true,
+        "score": "10 - 17",
         "channels": [
             "beinsports",
             "dazn"
@@ -5890,8 +5890,8 @@
         "time": "04:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "118 - 109",
         "channels": [
             "beinsports",
             "dazn"
@@ -5914,8 +5914,8 @@
         "time": "01:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "107 - 98",
         "channels": [
             "beinsports",
             "dazn"
@@ -5938,8 +5938,8 @@
         "time": "03:30",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "122 - 129",
         "channels": [
             "beinsports",
             "dazn"
@@ -6949,7 +6949,7 @@
     },
     {
         "id": "nba_401909456",
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "category": "nba",
         "sportIcon": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
         "isImgIcon": true,
@@ -6961,7 +6961,7 @@
         "team2Logo": "",
         "showHomeTeam2": false,
         "venue": "Hinkle Fieldhouse (Indianapolis - États-Unis)",
-        "time": "06:00",
+        "time": "02:00",
         "nature": "Saison Régulière",
         "isLive": false,
         "isFinished": false,
