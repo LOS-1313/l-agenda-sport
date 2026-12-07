@@ -4960,8 +4960,8 @@
         "time": "19:00",
         "nature": "Semaine 13 / 18",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "12 - 20",
         "channels": [
             "beinsports",
             "dazn"
@@ -4984,8 +4984,8 @@
         "time": "19:00",
         "nature": "Semaine 13 / 18",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "27 - 9",
         "channels": [
             "beinsports",
             "dazn"
@@ -5008,8 +5008,8 @@
         "time": "19:00",
         "nature": "Semaine 13 / 18",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "27 - 10",
         "channels": [
             "beinsports",
             "dazn"
@@ -5032,8 +5032,8 @@
         "time": "19:00",
         "nature": "Semaine 13 / 18",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "27 - 20",
         "channels": [
             "beinsports",
             "dazn"
@@ -5056,8 +5056,8 @@
         "time": "19:00",
         "nature": "Semaine 13 / 18",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "20 - 33",
         "channels": [
             "beinsports",
             "dazn"
@@ -5080,8 +5080,8 @@
         "time": "19:00",
         "nature": "Semaine 13 / 18",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "23 - 33",
         "channels": [
             "beinsports",
             "dazn"
@@ -5104,8 +5104,8 @@
         "time": "19:00",
         "nature": "Semaine 13 / 18",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "20 - 12",
         "channels": [
             "beinsports",
             "dazn"
@@ -5128,8 +5128,8 @@
         "time": "21:30",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "121 - 110",
         "channels": [
             "beinsports",
             "dazn"
@@ -5152,8 +5152,8 @@
         "time": "22:05",
         "nature": "Semaine 13 / 18",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "41 - 10",
         "channels": [
             "beinsports",
             "dazn"
@@ -5176,8 +5176,8 @@
         "time": "22:05",
         "nature": "Semaine 13 / 18",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "39 - 38",
         "channels": [
             "beinsports",
             "dazn"
@@ -5200,8 +5200,8 @@
         "time": "22:25",
         "nature": "Semaine 13 / 18",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "30 - 17",
         "channels": [
             "beinsports",
             "dazn"
@@ -5224,8 +5224,8 @@
         "time": "22:25",
         "nature": "Semaine 13 / 18",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "26 - 24",
         "channels": [
             "beinsports",
             "dazn"
@@ -5248,8 +5248,8 @@
         "time": "23:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "136 - 109",
         "channels": [
             "beinsports",
             "dazn"
@@ -5272,8 +5272,8 @@
         "time": "00:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "105 - 118",
         "channels": [
             "beinsports",
             "dazn"
@@ -5296,8 +5296,8 @@
         "time": "00:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "112 - 115",
         "channels": [
             "beinsports",
             "dazn"
@@ -5320,8 +5320,8 @@
         "time": "01:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "105 - 104",
         "channels": [
             "beinsports",
             "dazn"
@@ -5344,8 +5344,8 @@
         "time": "01:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "113 - 117",
         "channels": [
             "beinsports",
             "dazn"
@@ -5368,8 +5368,8 @@
         "time": "02:20",
         "nature": "Semaine 13 / 18",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "13 - 10",
         "channels": [
             "beinsports",
             "dazn"
@@ -5392,8 +5392,8 @@
         "time": "03:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "115 - 102",
         "channels": [
             "beinsports",
             "dazn"
