@@ -497,7 +497,7 @@
         "nature": "GP 10 / 23",
         "isLive": false,
         "isFinished": true,
-        "score": "1. ANT<br>2. LEC<br>3. VER<br>4. HAM<br>5. PIA<br>6. HAD<br>7. NOR<br>8. BOR<br>9. LIN<br>10. COL",
+        "score": "",
         "showHomeTeam1": false,
         "channels": [
             "canal+"
@@ -7684,8 +7684,8 @@
         "time": "01:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "110 - 99",
         "channels": [
             "beinsports",
             "dazn"
@@ -7708,8 +7708,8 @@
         "time": "01:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "106 - 108",
         "channels": [
             "beinsports",
             "dazn"
@@ -7732,8 +7732,8 @@
         "time": "01:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "133 - 101",
         "channels": [
             "beinsports",
             "dazn"
@@ -7756,8 +7756,8 @@
         "time": "01:30",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "134 - 103",
         "channels": [
             "beinsports",
             "dazn"
@@ -7780,8 +7780,8 @@
         "time": "02:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "120 - 125",
         "channels": [
             "beinsports",
             "dazn"
@@ -7804,8 +7804,8 @@
         "time": "02:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "119 - 104",
         "channels": [
             "beinsports",
             "dazn"
@@ -7828,8 +7828,8 @@
         "time": "02:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "135 - 129",
         "channels": [
             "beinsports",
             "dazn"
@@ -7852,8 +7852,8 @@
         "time": "02:15",
         "nature": "Semaine 14 / 18",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "27 - 9",
         "channels": [
             "beinsports",
             "dazn"
@@ -7876,8 +7876,8 @@
         "time": "02:30",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "107 - 113",
         "channels": [
             "beinsports",
             "dazn"
@@ -7900,8 +7900,8 @@
         "time": "03:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "124 - 106",
         "channels": [
             "beinsports",
             "dazn"
@@ -7924,8 +7924,8 @@
         "time": "03:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "115 - 119",
         "channels": [
             "beinsports",
             "dazn"
@@ -7948,8 +7948,8 @@
         "time": "04:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "111 - 103",
         "channels": [
             "beinsports",
             "dazn"
@@ -10332,6 +10332,30 @@
         ]
     },
     {
+        "id": "nfl_401873145",
+        "date": "2026-12-26",
+        "category": "nfl",
+        "sportIcon": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
+        "isImgIcon": true,
+        "team1": "Indianapolis Colts",
+        "team1Extra": "",
+        "team1Logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
+        "showHomeTeam1": true,
+        "team2": "Cincinnati Bengals",
+        "team2Logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
+        "showHomeTeam2": false,
+        "venue": "Lucas Oil Stadium (Indianapolis - USA)",
+        "time": "22:30",
+        "nature": "Semaine 16 / 18",
+        "isLive": false,
+        "isFinished": false,
+        "score": "",
+        "channels": [
+            "beinsports",
+            "dazn"
+        ]
+    },
+    {
         "id": "nba_401910189",
         "date": "2026-12-26",
         "category": "nba",
@@ -10395,6 +10419,30 @@
         "venue": "Kia Center (Orlando - États-Unis)",
         "time": "01:00",
         "nature": "Saison Régulière",
+        "isLive": false,
+        "isFinished": false,
+        "score": "",
+        "channels": [
+            "beinsports",
+            "dazn"
+        ]
+    },
+    {
+        "id": "nfl_401873147",
+        "date": "2026-12-27",
+        "category": "nfl",
+        "sportIcon": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
+        "isImgIcon": true,
+        "team1": "Minnesota Vikings",
+        "team1Extra": "",
+        "team1Logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+        "showHomeTeam1": true,
+        "team2": "Washington Commanders",
+        "team2Logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+        "showHomeTeam2": false,
+        "venue": "U.S. Bank Stadium (Minneapolis - USA)",
+        "time": "02:00",
+        "nature": "Semaine 16 / 18",
         "isLive": false,
         "isFinished": false,
         "score": "",
@@ -10489,79 +10537,7 @@
         "team2Logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
         "showHomeTeam2": false,
         "venue": "Mercedes-Benz Stadium (Atlanta - USA)",
-        "time": "06:00",
-        "nature": "Semaine 16 / 18",
-        "isLive": false,
-        "isFinished": false,
-        "score": "",
-        "channels": [
-            "beinsports",
-            "dazn"
-        ]
-    },
-    {
-        "id": "nfl_401873145",
-        "date": "2026-12-27",
-        "category": "nfl",
-        "sportIcon": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
-        "isImgIcon": true,
-        "team1": "Indianapolis Colts",
-        "team1Extra": "",
-        "team1Logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
-        "showHomeTeam1": true,
-        "team2": "Cincinnati Bengals",
-        "team2Logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
-        "showHomeTeam2": false,
-        "venue": "Lucas Oil Stadium (Indianapolis - USA)",
-        "time": "06:00",
-        "nature": "Semaine 16 / 18",
-        "isLive": false,
-        "isFinished": false,
-        "score": "",
-        "channels": [
-            "beinsports",
-            "dazn"
-        ]
-    },
-    {
-        "id": "nfl_401873147",
-        "date": "2026-12-27",
-        "category": "nfl",
-        "sportIcon": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
-        "isImgIcon": true,
-        "team1": "Minnesota Vikings",
-        "team1Extra": "",
-        "team1Logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
-        "showHomeTeam1": true,
-        "team2": "Washington Commanders",
-        "team2Logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
-        "showHomeTeam2": false,
-        "venue": "U.S. Bank Stadium (Minneapolis - USA)",
-        "time": "06:00",
-        "nature": "Semaine 16 / 18",
-        "isLive": false,
-        "isFinished": false,
-        "score": "",
-        "channels": [
-            "beinsports",
-            "dazn"
-        ]
-    },
-    {
-        "id": "nfl_401873144",
-        "date": "2026-12-27",
-        "category": "nfl",
-        "sportIcon": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
-        "isImgIcon": true,
-        "team1": "Pittsburgh Steelers",
-        "team1Extra": "",
-        "team1Logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
-        "showHomeTeam1": true,
-        "team2": "Carolina Panthers",
-        "team2Logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
-        "showHomeTeam2": false,
-        "venue": "Acrisure Stadium (Pittsburgh - USA)",
-        "time": "06:00",
+        "time": "19:00",
         "nature": "Semaine 16 / 18",
         "isLive": false,
         "isFinished": false,
@@ -10633,6 +10609,30 @@
         "team2Logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
         "showHomeTeam2": false,
         "venue": "MetLife Stadium (East Rutherford - USA)",
+        "time": "19:00",
+        "nature": "Semaine 16 / 18",
+        "isLive": false,
+        "isFinished": false,
+        "score": "",
+        "channels": [
+            "beinsports",
+            "dazn"
+        ]
+    },
+    {
+        "id": "nfl_401873144",
+        "date": "2026-12-27",
+        "category": "nfl",
+        "sportIcon": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
+        "isImgIcon": true,
+        "team1": "Pittsburgh Steelers",
+        "team1Extra": "",
+        "team1Logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+        "showHomeTeam1": true,
+        "team2": "Carolina Panthers",
+        "team2Logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
+        "showHomeTeam2": false,
+        "venue": "Acrisure Stadium (Pittsburgh - USA)",
         "time": "19:00",
         "nature": "Semaine 16 / 18",
         "isLive": false,
