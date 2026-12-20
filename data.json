@@ -497,7 +497,7 @@
         "nature": "GP 10 / 23",
         "isLive": false,
         "isFinished": true,
-        "score": "1. ANT<br>2. LEC<br>3. VER<br>4. HAM<br>5. PIA<br>6. HAD<br>7. NOR<br>8. BOR<br>9. LIN<br>10. COL",
+        "score": "",
         "showHomeTeam1": false,
         "channels": [
             "canal+"
@@ -8716,8 +8716,8 @@
         "time": "23:00",
         "nature": "Semaine 15 / 18",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "17 - 25",
         "channels": [
             "beinsports",
             "dazn"
@@ -8740,8 +8740,8 @@
         "time": "00:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "108 - 119",
         "channels": [
             "beinsports",
             "dazn"
@@ -8764,8 +8764,8 @@
         "time": "01:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "99 - 91",
         "channels": [
             "beinsports",
             "dazn"
@@ -8788,8 +8788,8 @@
         "time": "02:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "128 - 107",
         "channels": [
             "beinsports",
             "dazn"
@@ -8812,8 +8812,8 @@
         "time": "02:20",
         "nature": "Semaine 15 / 18",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "34 - 28",
         "channels": [
             "beinsports",
             "dazn"
@@ -8836,8 +8836,8 @@
         "time": "03:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "106 - 114",
         "channels": [
             "beinsports",
             "dazn"
