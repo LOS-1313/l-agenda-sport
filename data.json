@@ -497,7 +497,7 @@
         "nature": "GP 10 / 23",
         "isLive": false,
         "isFinished": true,
-        "score": "",
+        "score": "1. ANT<br>2. LEC<br>3. VER<br>4. HAM<br>5. PIA<br>6. HAD<br>7. NOR<br>8. BOR<br>9. LIN<br>10. COL",
         "showHomeTeam1": false,
         "channels": [
             "canal+"
@@ -8860,8 +8860,8 @@
         "time": "19:00",
         "nature": "Semaine 15 / 18",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "28 - 7",
         "channels": [
             "beinsports",
             "dazn"
@@ -8884,8 +8884,8 @@
         "time": "19:00",
         "nature": "Semaine 15 / 18",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "20 - 14",
         "channels": [
             "beinsports",
             "dazn"
@@ -8908,8 +8908,8 @@
         "time": "19:00",
         "nature": "Semaine 15 / 18",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "21 - 13",
         "channels": [
             "beinsports",
             "dazn"
@@ -8932,8 +8932,8 @@
         "time": "19:00",
         "nature": "Semaine 15 / 18",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "13 - 13",
         "channels": [
             "beinsports",
             "dazn"
@@ -8956,8 +8956,8 @@
         "time": "19:00",
         "nature": "Semaine 15 / 18",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "20 - 32",
         "channels": [
             "beinsports",
             "dazn"
@@ -8980,8 +8980,8 @@
         "time": "19:00",
         "nature": "Semaine 15 / 18",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "21 - 22",
         "channels": [
             "beinsports",
             "dazn"
@@ -9004,8 +9004,8 @@
         "time": "19:00",
         "nature": "Semaine 15 / 18",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "45 - 20",
         "channels": [
             "beinsports",
             "dazn"
@@ -9028,8 +9028,8 @@
         "time": "19:00",
         "nature": "Semaine 15 / 18",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "10 - 16",
         "channels": [
             "beinsports",
             "dazn"
@@ -9052,8 +9052,8 @@
         "time": "21:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "105 - 102",
         "channels": [
             "beinsports",
             "dazn"
@@ -9076,8 +9076,8 @@
         "time": "21:30",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "108 - 106",
         "channels": [
             "beinsports",
             "dazn"
@@ -9100,8 +9100,8 @@
         "time": "22:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "96 - 105",
         "channels": [
             "beinsports",
             "dazn"
@@ -9124,8 +9124,8 @@
         "time": "22:05",
         "nature": "Semaine 15 / 18",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "14 - 35",
         "channels": [
             "beinsports",
             "dazn"
@@ -9148,8 +9148,8 @@
         "time": "22:25",
         "nature": "Semaine 15 / 18",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "30 - 31",
         "channels": [
             "beinsports",
             "dazn"
@@ -9172,8 +9172,8 @@
         "time": "22:25",
         "nature": "Semaine 15 / 18",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "30 - 23",
         "channels": [
             "beinsports",
             "dazn"
@@ -9196,8 +9196,8 @@
         "time": "00:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "119 - 115",
         "channels": [
             "beinsports",
             "dazn"
@@ -9220,8 +9220,8 @@
         "time": "00:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "119 - 107",
         "channels": [
             "beinsports",
             "dazn"
@@ -9244,8 +9244,8 @@
         "time": "01:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "110 - 120",
         "channels": [
             "beinsports",
             "dazn"
@@ -9268,8 +9268,8 @@
         "time": "01:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "96 - 109",
         "channels": [
             "beinsports",
             "dazn"
@@ -9292,8 +9292,8 @@
         "time": "02:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "118 - 115",
         "channels": [
             "beinsports",
             "dazn"
@@ -9316,8 +9316,8 @@
         "time": "02:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "101 - 116",
         "channels": [
             "beinsports",
             "dazn"
@@ -9340,8 +9340,8 @@
         "time": "02:20",
         "nature": "Semaine 15 / 18",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "24 - 27",
         "channels": [
             "beinsports",
             "dazn"
@@ -9364,8 +9364,8 @@
         "time": "04:00",
         "nature": "Saison Régulière",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "124 - 132",
         "channels": [
             "beinsports",
             "dazn"
@@ -14652,30 +14652,6 @@
         ]
     },
     {
-        "id": "nba_401910325",
-        "date": "2027-01-13",
-        "category": "nba",
-        "sportIcon": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-        "isImgIcon": true,
-        "team1": "Portland Trail Blazers",
-        "team1Extra": "",
-        "team1Logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-        "showHomeTeam1": true,
-        "team2": "Orlando Magic",
-        "team2Logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-        "showHomeTeam2": false,
-        "venue": "Moda Center (Portland - États-Unis)",
-        "time": "04:00",
-        "nature": "Saison Régulière",
-        "isLive": false,
-        "isFinished": false,
-        "score": "",
-        "channels": [
-            "beinsports",
-            "dazn"
-        ]
-    },
-    {
         "id": "nba_401910326",
         "date": "2027-01-13",
         "category": "nba",
@@ -14689,6 +14665,30 @@
         "team2Logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
         "showHomeTeam2": false,
         "venue": "Chase Center (San Francisco - États-Unis)",
+        "time": "04:00",
+        "nature": "Saison Régulière",
+        "isLive": false,
+        "isFinished": false,
+        "score": "",
+        "channels": [
+            "beinsports",
+            "dazn"
+        ]
+    },
+    {
+        "id": "nba_401910325",
+        "date": "2027-01-13",
+        "category": "nba",
+        "sportIcon": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+        "isImgIcon": true,
+        "team1": "Portland Trail Blazers",
+        "team1Extra": "",
+        "team1Logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+        "showHomeTeam1": true,
+        "team2": "Orlando Magic",
+        "team2Logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+        "showHomeTeam2": false,
+        "venue": "Moda Center (Portland - États-Unis)",
         "time": "05:00",
         "nature": "Saison Régulière",
         "isLive": false,
