@@ -10084,8 +10084,8 @@
         "time": "02:15",
         "nature": "Semaine 16 / 18",
         "isLive": false,
-        "isFinished": false,
-        "score": "",
+        "isFinished": true,
+        "score": "13 - 17",
         "channels": [
             "beinsports",
             "dazn"
